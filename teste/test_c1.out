@@ -1,0 +1,50 @@
+cuvant cheie - int
+identificator - a
+separator - ;
+operator - *
+identificator - dgbdb
+operator - *
+constanta sir - "/*kjh*/"
+constanta sir - "/*"
+identificator - kjh
+constanta sir - "'\"'"
+cuvant cheie - int
+identificator - main
+separator - (
+separator - )
+separator - {
+cuvant cheie - if
+separator - (
+separator - (
+constanta flotanta - 12e3
+operator - -
+identificator - e12
+operator - +
+constanta intreaga - 3
+operator - ==
+constanta flotanta - 10.5e+2
+identificator - e12
+operator - .
+identificator - e5
+operator - <<=
+identificator - e
+operator - *
+operator - /
+identificator - e12
+operator - .
+identificator - eef
+separator - )
+operator - ++
+identificator - a
+operator - ++
+operator - +
+identificator - e
+operator - +
+constanta intreaga - 5
+identificator - ef
+operator - --
+operator - .
+identificator - ef
+separator - )
+separator - }
+eroare lexicala - pozitia 293
